@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c6na4jdbms202"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3k0bi"]
+load_path = "res://.godot/imported/Horror_Floor_14-128x128.png-66d519159db0de4b32291ad20e720007.s3tc.ctex"
+
+[resource]
+albedo_color = Color(0.77150434, 0.8072018, 0.95115095, 1)
+albedo_texture = SubResource("CompressedTexture2D_3k0bi")
+albedo_texture_force_srgb = true
+uv1_scale = Vector3(6, 6, 6)
+uv2_scale = Vector3(6, 6, 6)

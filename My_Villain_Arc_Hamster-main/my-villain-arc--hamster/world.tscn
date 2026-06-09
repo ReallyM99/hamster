@@ -1,0 +1,165 @@
+[gd_scene format=3 uid="uid://cwugavtkkugk3"]
+
+[ext_resource type="PackedScene" uid="uid://csj3gkxd10l5e" path="res://Table.glb" id="2_hiqwa"]
+[ext_resource type="Texture2D" uid="uid://ctioxis0p6tfx" path="res://Horror_Wall_01-512x512.png" id="2_k3n1d"]
+[ext_resource type="Script" uid="uid://v666qngiuqef" path="res://player.gd" id="2_tlwt5"]
+[ext_resource type="PackedScene" uid="uid://cxk8vagfb2jxt" path="res://Cabinet.glb" id="3_2u3nc"]
+[ext_resource type="PackedScene" uid="uid://jcc1x65k51ti" path="res://Counter_Sink.glb" id="6_ikiii"]
+[ext_resource type="PackedScene" uid="uid://c14kwc8o02i6s" path="res://Microwave.glb" id="8_26xuy"]
+[ext_resource type="PackedScene" uid="uid://dkw1hpy6ay5sh" path="res://Cutting_Board.glb" id="9_bc84e"]
+[ext_resource type="PackedScene" uid="uid://c71mnyburvogh" path="res://Counter_Drawers.glb" id="10_wukud"]
+[ext_resource type="PackedScene" uid="uid://d37oph2y3t7nf" path="res://Counter_Corner.glb" id="11_il2jm"]
+[ext_resource type="PackedScene" uid="uid://nc47va3wjd4n" path="res://Chair.glb" id="14_bo7i5"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_gv5m4"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_f3sb7"]
+sky_material = SubResource("ProceduralSkyMaterial_gv5m4")
+
+[sub_resource type="Environment" id="Environment_fj7yv"]
+background_mode = 2
+sky = SubResource("Sky_f3sb7")
+tonemap_mode = 2
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3k0bi"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2o6r5"]
+albedo_texture = SubResource("CompressedTexture2D_3k0bi")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_70uel"]
+albedo_texture = ExtResource("2_k3n1d")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hiqwa"]
+albedo_texture = ExtResource("2_k3n1d")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2u3nc"]
+albedo_texture = ExtResource("2_k3n1d")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_udxuc"]
+albedo_texture = ExtResource("2_k3n1d")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ikiii"]
+albedo_texture = ExtResource("2_k3n1d")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_aqk2v"]
+radius = 0.05
+height = 0.1
+
+[node name="World" type="Node3D" unique_id=403185701]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=645500909]
+environment = SubResource("Environment_fj7yv")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1577766638]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Floor" type="CSGBox3D" parent="." unique_id=1815589157]
+material_override = SubResource("StandardMaterial3D_2o6r5")
+use_collision = true
+size = Vector3(10, 0.1, 10)
+
+[node name="Ceilling" type="CSGBox3D" parent="." unique_id=1309250562]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+material_override = SubResource("StandardMaterial3D_70uel")
+use_collision = true
+size = Vector3(10, 0.1, 10)
+
+[node name="wall" type="CSGBox3D" parent="." unique_id=1042746336]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4922423, 4.9209332)
+material_override = SubResource("StandardMaterial3D_hiqwa")
+use_collision = true
+size = Vector3(10, 3, 0.1)
+
+[node name="wall2" type="CSGBox3D" parent="." unique_id=1224919814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.01316452, 1.4497476, -4.9448147)
+material_override = SubResource("StandardMaterial3D_2u3nc")
+use_collision = true
+size = Vector3(10, 3, 0.1)
+
+[node name="wall3" type="CSGBox3D" parent="." unique_id=1613120749]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.9531565, 1.4499319, 0.003926635)
+material_override = SubResource("StandardMaterial3D_udxuc")
+use_collision = true
+size = Vector3(10, 3, 0.1)
+
+[node name="holecutter_door2" type="CSGBox3D" parent="wall3" unique_id=365319546]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 2.9330542, -0.43318915, -0.09403038)
+operation = 2
+size = Vector3(1, 2, 1)
+
+[node name="holecutter_door3" type="CSGBox3D" parent="wall3" unique_id=1723755077]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.9330543, -0.43318915, -0.09403038)
+operation = 2
+size = Vector3(1, 2, 1)
+
+[node name="wall4" type="CSGBox3D" parent="." unique_id=793226783]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -4.9597654, 1.4499319, 0.03890407)
+material_override = SubResource("StandardMaterial3D_ikiii")
+use_collision = true
+size = Vector3(10, 3, 0.1)
+
+[node name="holecutter_door" type="CSGBox3D" parent="wall4" unique_id=910796662]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2.031968, -0.43318915, -0.18110847)
+operation = 2
+size = Vector3(1, 2, 1)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=737785446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16825747, 2.7721024, 0.051577777)
+
+[node name="Table2" parent="." unique_id=162992984 instance=ExtResource("2_hiqwa")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.172, 0, -1.4042015)
+
+[node name="Player" type="CharacterBody3D" parent="." unique_id=2043735666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3195966, 0.96533513)
+script = ExtResource("2_tlwt5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Player" unique_id=1060503477]
+shape = SubResource("CapsuleShape3D_aqk2v")
+
+[node name="Camera3D" type="Camera3D" parent="Player" unique_id=529023883]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+
+[node name="RayCast3D" type="RayCast3D" parent="Player/Camera3D" unique_id=1532322202]
+target_position = Vector3(0, 0, -0.3)
+
+[node name="Counter_Sink2" parent="." unique_id=1383360232 instance=ExtResource("6_ikiii")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.75674, 0.062796175, 0.2539556)
+
+[node name="Microwave2" parent="." unique_id=697270554 instance=ExtResource("8_26xuy")]
+transform = Transform3D(-0.8660254, 0, 0.50000006, 0, 1, 0, -0.50000006, 0, -0.8660254, 5.8356676, 0.05118209, 2.45219)
+
+[node name="Cutting_Board2" parent="." unique_id=1553568936 instance=ExtResource("9_bc84e")]
+transform = Transform3D(0.944089, 0, 0.32969064, 0, 1, 0, -0.32969064, 0, 0.944089, -0.5852243, -0.00052571297, -2.8848934)
+
+[node name="Counter_Drawers2" parent="." unique_id=615102829 instance=ExtResource("10_wukud")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.756302, 0.061089754, 1.6228225)
+
+[node name="Chair2" parent="." unique_id=1614739272 instance=ExtResource("14_bo7i5")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 2.314679, 0, -3.0325222)
+
+[node name="Chair4" parent="." unique_id=2085142636 instance=ExtResource("14_bo7i5")]
+transform = Transform3D(-0.9848077, 0, 0.17364822, 0, 1, 0, -0.17364822, 0, -0.9848077, 1.4267448, 0, -7.139557)
+
+[node name="Chair6" parent="." unique_id=256134581 instance=ExtResource("14_bo7i5")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 1.4255673, 0, -7.7029138)
+
+[node name="Chair5" parent="." unique_id=1158198967 instance=ExtResource("14_bo7i5")]
+transform = Transform3D(1.1924881e-08, 0, -1, 0, 1, 0, 1, 0, 1.1924881e-08, -2.9170616, 0, -6.066)
+
+[node name="Cabinet3" parent="." unique_id=2122719240 instance=ExtResource("3_2u3nc")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.6080933, 0.8829676, 4.758742)
+
+[node name="Cabinet5" parent="." unique_id=1203656084 instance=ExtResource("3_2u3nc")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.9170566, 0.8829676, 4.758742)
+
+[node name="Cabinet6" parent="." unique_id=1210856584 instance=ExtResource("3_2u3nc")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 5.232856, 0.8829676, 4.758742)
+
+[node name="Cabinet7" parent="." unique_id=982533924 instance=ExtResource("3_2u3nc")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 4.5570064, 0.8829676, 4.758742)
+
+[node name="Counter_Corner3" parent="." unique_id=2092278472 instance=ExtResource("11_il2jm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.448, 0.06104952, 4.959)

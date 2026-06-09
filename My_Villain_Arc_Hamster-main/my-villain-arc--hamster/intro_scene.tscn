@@ -1,0 +1,280 @@
+[gd_scene format=3 uid="uid://w3n14vsb1n8v"]
+
+[ext_resource type="Texture2D" uid="uid://d1js0q1qgrd21" path="res://hamster_pov_cinematic.jpg" id="1_fqpck"]
+[ext_resource type="Texture2D" uid="uid://cron0ak8d27jf" path="res://hamster_wheel_cinematic.jpg" id="2_x3ncd"]
+[ext_resource type="Texture2D" uid="uid://hsfcnyw42f8g" path="res://empty_cage_cinematic.jpg" id="3_2glrg"]
+
+[sub_resource type="Animation" id="Animation_2glrg"]
+length = 51.333332
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.09, 20),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Label:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 4.11, 9.900521),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("TextureRect2:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(10.03, 12.366667, 20.533333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Label2:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(11.333333, 16.166666, 20.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("TextureRect3:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(18.233334, 20.766666, 31.933332),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Label3:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(21.266666, 24.166666, 35.8),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Label4:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(30.416859, 30.5, 37.166668, 37.237473),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("TextureRect4:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(29.121578, 31.07933),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_o8unc"]
+resource_name = "intro cinematic"
+length = 8.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TextureRect:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.03),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Label:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 4.0333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_b1u3c"]
+_data = {
+&"RESET": SubResource("Animation_2glrg"),
+&"intro cinematic": SubResource("Animation_o8unc")
+}
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_x3ncd"]
+load_path = "res://.godot/imported/speech_cinematic.jpg-7690aa35567c1893c427a01d036bc065.ctex"
+
+[node name="Intro Scene" type="Control" unique_id=583259093]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1504865221]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1184323696]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.058000002
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -37.584
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_fqpck")
+
+[node name="Label" type="Label" parent="." unique_id=332139827]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 66.0
+offset_top = 503.0
+offset_right = 710.0
+offset_bottom = 680.0
+theme_override_font_sizes/font_size = 30
+text = "Dark kitchen.
+ Rain outside.
+ The soft buzzing of a TV from another room.
+"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1714903314]
+libraries/ = SubResource("AnimationLibrary_b1u3c")
+autoplay = &"intro cinematic"
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=917668537]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=306493364]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.058000002
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -37.584
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_x3ncd")
+
+[node name="TextureRect3" type="TextureRect" parent="." unique_id=181498215]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.058000002
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -37.584
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CompressedTexture2D_x3ncd")
+
+[node name="TextureRect4" type="TextureRect" parent="." unique_id=231731072]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = -123.0
+offset_top = -62.000008
+offset_right = 1285.0
+offset_bottom = 706.0
+texture = ExtResource("3_2glrg")
+
+[node name="Label2" type="Label" parent="." unique_id=1420485999]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 47.0
+offset_top = 16.0
+offset_right = 691.0
+offset_bottom = 328.0
+theme_override_font_sizes/font_size = 30
+text = "A hamster wheel spins endlessly.
+Pringle runs inside it mechanically.
+Again.
+And again.
+And again.
+
+"
+
+[node name="Label3" type="Label" parent="." unique_id=346337895]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = -92.0
+offset_top = 486.0
+offset_right = 1325.0
+offset_bottom = 753.0
+rotation = 0.0076426053
+theme_override_font_sizes/font_size = 27
+text = "\"...And don't have mercy for any of those slaves. We need to show them we are the superior race.\"
+\"Yes sir!\"
+\"I will be waiting for the report at the end of the day. Dismissed\"
+\"Yes sir.\"
+
+"
+
+[node name="Label4" type="Label" parent="." unique_id=1997610660]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = -70.0
+offset_top = 6.0
+offset_right = 896.25104
+offset_bottom = 539.645
+rotation = -0.0018113507
+theme_override_font_sizes/font_size = 27
+text = "I felt my eyes twitching and I try to get a sight of what's around me. The promising wheel, the little hideout and the feeder with some leftover-seeds were not strangers to me. But something was strange. It was like I had a dream and remembered something.
+
+Yes, that's right...I should not be here. I am the god of the most superior race country in the world.
+This is unacceptable. I need to get to work.
+
+
+"
+autowrap_mode = 3
+justification_flags = 171
